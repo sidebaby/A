@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RootNamespace>Robot.Game</RootNamespace>
+    <AssemblyName>RobotCare.Core</AssemblyName>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../CashEngine.Core/**/*.cs" />
+    <Compile Include="../CashEngine.Persistence/**/*.cs" />
+    <Compile Include="../Robot/**/*.cs" />
+    <Compile Include="../Tasks/**/*.cs" />
+    <Compile Include="../Interventions/**/*.cs" />
+    <Compile Include="../Dialogue/**/*.cs" />
+    <Compile Include="../Session/**/*.cs" />
+  </ItemGroup>
+</Project>
