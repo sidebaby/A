@@ -1,0 +1,91 @@
+; robot care game — task and mistake definitions
+; 5 tasks, 8 mistakes. All prose lives in dialogue files, never here.
+
+#task water_plant
+name=water the plant
+subject=plant
+lesson=soil
+kind=make
+mistakes=overwatered, knocked_pot
+
+#mistake overwatered
+task=water_plant
+subject=plant
+concept=the soil only drinks what it needs
+consequence=floor is wet
+
+#mistake knocked_pot
+task=water_plant
+subject=pot
+concept=elbow the handle away from the edge
+consequence=pot is on the floor
+
+#task wash_cup
+name=wash a cup
+subject=cup
+lesson=grip
+kind=make
+mistakes=dropped_cup, left_soap
+
+#mistake dropped_cup
+task=wash_cup
+subject=cup
+concept=two hands for the round things
+consequence=cup broken on the floor
+
+#mistake left_soap
+task=wash_cup
+subject=cup
+concept=rinse until the squeak
+consequence=cup has foam in it
+
+#task sort_mail
+name=sort the mail
+subject=letters
+lesson=address
+kind=make
+mistakes=mixed_letters, opened_letter
+
+#mistake mixed_letters
+task=sort_mail
+subject=letters
+concept=the number at the end decides the pile
+consequence=letters are in the wrong pile
+
+#mistake opened_letter
+task=sort_mail
+subject=envelope
+concept=the seal is not a lid
+consequence=envelope is open
+
+#task feed_cat
+name=feed the cat
+subject=cat
+lesson=portion
+kind=make
+mistakes=double_feeded, spilled_food
+
+#mistake double_feeded
+task=feed_cat
+subject=cat
+concept=one scoop, then the bowl goes away
+consequence=bowl is full again and the cat did not move
+
+#mistake spilled_food
+task=feed_cat
+subject=food
+concept=pour with the wrist down
+consequence=food is on the floor beside the bowl
+
+#task charge_self
+name=charge yourself
+subject=cable
+lesson=outlet
+kind=learn
+mistakes=wrong_outlet
+
+#mistake wrong_outlet
+task=charge_self
+subject=cable
+concept=the tall outlet gives power, the short one gives data
+consequence=cable is in the wrong socket and nothing is charging
